@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Try a no-code reading-log example, explore statistics in plain language, and practice analyzing data with R or Python.">
+  <meta name="description" content="A curated free learning pathway in R, data science, statistics, Python, and reproducible analysis, with links to original open educational resources.">
   <title>Learn Data Analysis | Tamal Joyti Roy</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -89,6 +89,8 @@
     .learning-page strong{font-size:16px;line-height:1.3}.learning-page small{font-size:12px;color:var(--muted);line-height:1.5}
     .learning-arrow{font-size:12px;font-weight:700;color:var(--green);margin-top:3px}
     @media(max-width:650px){.learning-pages{grid-template-columns:1fr}.learning-page{padding:15px}}
+
+    .resource-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px;margin-top:22px}.resource-entry{border:1px solid var(--line);border-radius:14px;background:var(--paper);padding:20px;min-width:0}.resource-entry h3{font:600 21px Newsreader,serif;margin:8px 0}.resource-entry h3 a{color:var(--green);text-underline-offset:4px}.resource-entry p{margin:7px 0;font-size:14px}.resource-entry .resource-kind{font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);font-weight:700}.resource-entry .resource-by{font-weight:650}.resource-entry .resource-license{font-size:12px;color:var(--muted);border-top:1px solid var(--line);padding-top:9px;margin-top:12px}@media(max-width:650px){.resource-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -125,16 +127,30 @@
 <main>
   <header class="page-header wrap">
     <h1>Learn data analysis</h1>
-    <p>Start with a question, look at the data, and explain what you found. Each statistics lesson uses a familiar example, with formulas available when you’re ready.</p>
+    <p>A carefully curated, free-to-access learning library. Start with R and data science, then learn statistics, Python, and reproducible workflows through trusted original resources.</p>
     <div class="coding-jump" aria-label="Learning paths">
-      <a href="#first-analysis">Try your first analysis</a>
-      <a href="#chapters">Browse statistics lessons</a>
-      <a href="#r-track">Learn with R</a>
-      <a href="#penguins-project">Analyze real penguin data</a>
-      <a href="#py-track">Learn with Python</a>
+      <a href="#r-start">Chapter 1: R &amp; Data Science</a>
+      <a href="#stat-learn">Statistics resources</a>
+      <a href="#python-learn">Python resources</a>
+      <a href="#workflow-learn">Real-world workflow</a>
+      <a href="#chapters">13 statistics lessons</a>
     </div>
   </header>
   <div class="wrap">
+    <section class="chapter resource-section" id="r-start" aria-labelledby="r-start-title"><div class="meta">01 · R and Data Science</div><h2 id="r-start-title">Start here: R and Data Science</h2><p class="chapter-intro">Learn to read, clean, explore, summarize, and visualize real data. Follow these resources in order; you do not need to pay for a course.</p><div class="resource-grid"><article class="resource-entry"><div class="resource-kind">Beginner</div><h3><a href="https://rstudio-education.github.io/hopr/" target="_blank" rel="noopener noreferrer">Hands-On Programming with R ↗</a></h3><p class="resource-by">Garrett Grolemund</p><p>Start here if you have never programmed. Learn R objects, functions, and basic programming.</p><p class="resource-license">Free online; CC BY-NC-ND 4.0</p></article>
+<article class="resource-entry"><div class="resource-kind">Beginner</div><h3><a href="https://datacarpentry.org/R-ecology-lesson/" target="_blank" rel="noopener noreferrer">Data Carpentry: Data Analysis and Visualization in R ↗</a></h3><p class="resource-by">The Carpentries</p><p>Guided practice with importing data, data frames, wrangling, and ggplot2; assumes no coding experience.</p><p class="resource-license">Free open lesson; CC BY 4.0</p></article>
+<article class="resource-entry"><div class="resource-kind">Beginner</div><h3><a href="https://r4ds.hadley.nz/" target="_blank" rel="noopener noreferrer">R for Data Science (2e) ↗</a></h3><p class="resource-by">Hadley Wickham, Mine Çetinkaya-Rundel &amp; Garrett Grolemund</p><p>The core learning path: import → transform → tidy → visualize → communicate with the tidyverse.</p><p class="resource-license">Free to read; CC BY-NC-ND 3.0</p></article>
+<article class="resource-entry"><div class="resource-kind">Reference</div><h3><a href="https://rstudio.github.io/cheatsheets/" target="_blank" rel="noopener noreferrer">Posit R and tidyverse cheatsheets ↗</a></h3><p class="resource-by">Posit and contributors</p><p>Keep dplyr, ggplot2, tidyr, import, and Quarto reference sheets nearby as you practice.</p><p class="resource-license">Free reference sheets; repository CC BY 4.0</p></article>
+<article class="resource-entry"><div class="resource-kind">Practice</div><h3><a href="https://github.com/rfordatascience/tidytuesday" target="_blank" rel="noopener noreferrer">TidyTuesday datasets and community ↗</a></h3><p class="resource-by">Data Science Learning Community</p><p>New real-world datasets to practice exploratory analysis and produce a clear chart and explanation.</p><p class="resource-license">Free public datasets; check each dataset’s attribution/license</p></article></div></section>
+<section class="chapter resource-section" id="stat-learn" aria-labelledby="stat-learn-title"><div class="meta">02 · Statistics</div><h2 id="stat-learn-title">Understand what your analysis means</h2><p class="chapter-intro">Learn variation, inference, uncertainty, regression, and sound interpretation alongside R.</p><div class="resource-grid"><article class="resource-entry"><div class="resource-kind">Beginner to intermediate</div><h3><a href="https://openintrostat.github.io/ims/" target="_blank" rel="noopener noreferrer">Introduction to Modern Statistics (2e) ↗</a></h3><p class="resource-by">Mine Çetinkaya-Rundel &amp; Johanna Hardin</p><p>A free, foundational text on study design, data, uncertainty, and inference.</p><p class="resource-license">Free/open textbook; CC BY-SA 3.0</p></article>
+<article class="resource-entry"><div class="resource-kind">Intermediate</div><h3><a href="https://moderndive.com/v2/" target="_blank" rel="noopener noreferrer">Statistical Inference via Data Science (ModernDive 2e) ↗</a></h3><p class="resource-by">Chester Ismay, Albert Y. Kim &amp; Arturo Valdivia</p><p>Connect tidyverse analysis to sampling, confidence intervals, hypothesis tests, and regression.</p><p class="resource-license">Free/open textbook; CC BY-NC-SA 4.0</p></article>
+<article class="resource-entry"><div class="resource-kind">Reference</div><h3><a href="#chapters" >Statistics learning notes on this site ↗</a></h3><p class="resource-by">Tamal Joyti Roy</p><p>Read the 13 existing explanations in plain language before interpreting results.</p><p class="resource-license">Original site notes</p></article></div></section>
+<section class="chapter resource-section" id="python-learn" aria-labelledby="python-learn-title"><div class="meta">03 · Python</div><h2 id="python-learn-title">Add Python after mastering one workflow</h2><p class="chapter-intro">R is enough to start. Python becomes useful for broader programming and data pipelines.</p><div class="resource-grid"><article class="resource-entry"><div class="resource-kind">Beginner to intermediate</div><h3><a href="https://www.carpentries.org/lessons/" target="_blank" rel="noopener noreferrer">Data Carpentry lessons ↗</a></h3><p class="resource-by">The Carpentries</p><p>Find beginner Python lessons that cover loading, cleaning, and visualizing data.</p><p class="resource-license">Free openly licensed educational lessons</p></article>
+<article class="resource-entry"><div class="resource-kind">Intermediate</div><h3><a href="https://jakevdp.github.io/PythonDataScienceHandbook/" target="_blank" rel="noopener noreferrer">Python Data Science Handbook ↗</a></h3><p class="resource-by">Jake VanderPlas</p><p>Build skills in NumPy, pandas, Matplotlib, and exploratory analysis; some examples use older versions.</p><p class="resource-license">Free to read; text CC BY-NC-ND, code MIT</p></article></div></section>
+<section class="chapter resource-section" id="workflow-learn" aria-labelledby="workflow-learn-title"><div class="meta">04 · Real-world workflow</div><h2 id="workflow-learn-title">Practice reproducible and responsible data science</h2><p class="chapter-intro">Move beyond tutorials: document your decisions, use version control, practice with traceable datasets, and explain limitations.</p><div class="resource-grid"><article class="resource-entry"><div class="resource-kind">All levels</div><h3><a href="https://www.carpentries.org/lessons/" target="_blank" rel="noopener noreferrer">The Carpentries lesson catalog ↗</a></h3><p class="resource-by">The Carpentries</p><p>Explore SQL, spreadsheets, data organization, and reproducible research fundamentals.</p><p class="resource-license">Free/open instructional resources</p></article>
+<article class="resource-entry"><div class="resource-kind">Reference</div><h3><a href="https://rstudio.github.io/cheatsheets/" target="_blank" rel="noopener noreferrer">Posit cheatsheets: Quarto and reproducible workflows ↗</a></h3><p class="resource-by">Posit and contributors</p><p>Learn how to turn an analysis into a shareable, reproducible report.</p><p class="resource-license">Free openly licensed reference sheets</p></article>
+<article class="resource-entry"><div class="resource-kind">Practice</div><h3><a href="https://github.com/rfordatascience/tidytuesday" target="_blank" rel="noopener noreferrer">TidyTuesday: choose a real dataset ↗</a></h3><p class="resource-by">Data Science Learning Community</p><p>Reproduce a chart, ask one new question, and cite the data provider.</p><p class="resource-license">Check original dataset rights before redistribution</p></article></div></section>
+    <section class="chapter" id="learning-roadmap" aria-labelledby="roadmap-title"><div class="meta">Your learning pathway</div><h2 id="roadmap-title">From beginner to independent data analyst</h2><p>Work through these milestones at your own pace. A good data scientist must be able to formulate a useful question, check data quality, choose methods, communicate uncertainty, and reproduce results—not merely run code.</p><ol><li><strong>Start with R:</strong> learn variables, tables, functions, and reading a CSV (Hands-On Programming with R).</li><li><strong>Learn the tidyverse:</strong> import, tidy, filter, summarize, join, and visualize datasets (R for Data Science).</li><li><strong>Study statistics:</strong> distributions, estimation, inference, regression, and bias (OpenIntro and ModernDive).</li><li><strong>Build a small portfolio:</strong> pick a licensed public dataset, document its source, clean it, create two charts, and explain findings and limitations.</li><li><strong>Expand only when needed:</strong> study Python, SQL, Git, reproducibility, then predictive modeling and evaluation.</li></ol><p><strong>Suggested first project:</strong> use a TidyTuesday dataset to answer one narrow question; publish a short Quarto report with code, provenance, one visualization, and a limitations paragraph.</p><p><strong>Access and licensing:</strong> links point to the original authors. Free-to-read is not the same as unrestricted open licensing. Resources with NC/ND terms can be linked to, but their text or images should not be copied or remixed here without permission. Follow each source’s license and attribution requirements, especially for individual datasets.</p></section>
     <article class="chapter first-analysis" id="first-analysis" aria-labelledby="first-analysis-title">
       <h2 id="first-analysis-title">Your first analysis</h2>
       <p>Four students kept a reading log. Here’s how many pages each student recorded on Monday and Tuesday. The log is fictional.</p>
@@ -156,8 +172,8 @@
       </details>
       <div class="chapter-links">
         <a href="#ch1">Next, learn about averages →</a>
-        <a href="#r-track">Analyze the full log in R</a>
-        <a href="#py-track">Analyze the full log in Python</a>
+        <a href="#r-start">Learn data analysis in R</a>
+        <a href="#python-learn">Find Python learning resources</a>
       </div>
     </article>
 
@@ -999,385 +1015,6 @@
       </ul>
     </section>
 
-    <section class="chapter coding-track" id="r-track" aria-labelledby="r-title">
-      <div class="meta">Data science project · School reading log</div>
-      <h2 id="r-title">Data Science with R</h2>
-      <p>Use R or RStudio. This track uses base R, so you can begin without installing any R packages. Run these five code chunks in order in the same session. The first chunk includes the full practice dataset.</p>
-      <ol class="coding-toc">
-        <li><a href="#r-1">Read and clean the data</a></li>
-        <li><a href="#r-2">Make a new column</a></li>
-        <li><a href="#r-3">Filter and sort rows</a></li>
-        <li><a href="#r-4">Summarize by day</a></li>
-        <li><a href="#r-5">Draw and read a bar chart</a></li>
-      </ol>
-      <p><a href="#penguins-project">Next project: analyze real penguin data with tidyverse</a></p>
-    </section>
-
-    <article class="chapter coding-lesson" id="r-1" aria-labelledby="r-1-title">
-      <div class="meta">R · Chapter 1</div>
-      <h2 id="r-1-title">Read and clean the data</h2>
-      <p>A CSV is a table written as text. Each row in this fictional reading log is one student’s record for one day. Trim extra spaces so “ Mon ” and “Mon” match. Remove the exact duplicate, then leave out rows that lack a measurement or have a negative count. A real zero is useful data, so keep it.</p>
-      <pre class="code-sample" tabindex="0" aria-label="R code for chapter 1"><code>csv_text &lt;- "student,day,minutes,pages
-A, Mon ,20,12
-A,Tue,30,18
-B,Mon,15,9
-B,Tue,25,10
-B,Tue,25,10
-C,Mon,10,0
-C,Tue,40,24
-D,Mon,0,0
-D,Tue,20,8
-E,Mon,,7
-F,Tue,12,-2"
-raw &lt;- read.csv(text = csv_text, na.strings = c("", "NA"),
-                stringsAsFactors = FALSE)
-
-clean &lt;- raw
-clean$day &lt;- trimws(clean$day)
-clean &lt;- unique(clean)
-clean &lt;- clean[complete.cases(clean) &amp;
-               clean$minutes &gt;= 0 &amp; clean$pages &gt;= 0, ]
-
-cat(nrow(raw), "raw rows;", nrow(clean), "clean rows\n")
-print(clean)</code></pre>
-      <p><strong>Check your result.</strong> You should see 11 raw rows and 8 clean rows. Student D’s Monday record stays because both recorded values are zero.</p>
-      <p><strong>Try it.</strong> Find the three rows that the cleaning rules remove. How is a blank different from zero?</p>
-      <div class="chapter-links"><a href="#r-track">All R chapters</a><a href="#py-1">This chapter in Python</a><a href="#r-2">Next chapter →</a></div>
-    </article>
-
-    <article class="chapter coding-lesson" id="r-2" aria-labelledby="r-2-title">
-      <div class="meta">R · Chapter 2</div>
-      <h2 id="r-2-title">Make a new column</h2>
-      <p>A rate helps compare sessions of different lengths. Divide pages by minutes to find pages per minute. Calculate the rate only when reading time is greater than zero. A zero-minute record has no defined reading rate, while reading zero pages in ten minutes gives a rate of zero.</p>
-      <pre class="code-sample" tabindex="0" aria-label="R code for chapter 2"><code>clean$pages_per_minute &lt;- NA_real_
-has_time &lt;- clean$minutes &gt; 0
-clean$pages_per_minute[has_time] &lt;-
-  clean$pages[has_time] / clean$minutes[has_time]
-
-print(clean[c("student", "day", "pages_per_minute")])</code></pre>
-      <p><strong>Check your result.</strong> A’s Monday rate is 12 ÷ 20 = 0.60 pages per minute. D’s Monday rate is missing, shown as NA in R and NaN in pandas.</p>
-      <p><strong>Try it.</strong> Find C’s rate on Monday. Compare it with D’s rate on that day.</p>
-      <div class="chapter-links"><a href="#r-track">All R chapters</a><a href="#py-2">This chapter in Python</a><a href="#r-3">Next chapter →</a></div>
-    </article>
-
-    <article class="chapter coding-lesson" id="r-3" aria-labelledby="r-3-title">
-      <div class="meta">R · Chapter 3</div>
-      <h2 id="r-3-title">Filter and sort rows</h2>
-      <p>Ask a smaller question. Which records show at least 20 minutes of reading? A filter keeps rows that match a rule. Sort the result so the longest sessions appear first. Keep this result in a new table so you can still use the full clean dataset later.</p>
-      <pre class="code-sample" tabindex="0" aria-label="R code for chapter 3"><code>long_sessions &lt;- clean[clean$minutes &gt;= 20, ]
-long_sessions &lt;- long_sessions[
-  order(-long_sessions$minutes, long_sessions$student,
-        long_sessions$day), ]
-
-print(long_sessions[c("student", "day", "minutes", "pages")])</code></pre>
-      <p><strong>Check your result.</strong> Five rows pass the filter. C’s 40-minute Tuesday session comes first.</p>
-      <p><strong>Try it.</strong> Change the rule from at least 20 minutes to more than 20 minutes. How many rows remain?</p>
-      <div class="chapter-links"><a href="#r-track">All R chapters</a><a href="#py-3">This chapter in Python</a><a href="#r-4">Next chapter →</a></div>
-    </article>
-
-    <article class="chapter coding-lesson" id="r-4" aria-labelledby="r-4-title">
-      <div class="meta">R · Chapter 4</div>
-      <h2 id="r-4-title">Summarize by day</h2>
-      <p>A group summary turns many rows into one row per group. Split the full clean table by day, count the records, and calculate the mean pages for each day. The mean is total pages divided by the number of records in that group, including the valid zero-page records.</p>
-      <pre class="code-sample" tabindex="0" aria-label="R code for chapter 4"><code>daily &lt;- aggregate(pages ~ day, data = clean, FUN = mean)
-names(daily)[names(daily) == "pages"] &lt;- "mean_pages"
-counts &lt;- table(clean$day)
-daily$records &lt;- as.integer(counts[daily$day])
-
-print(daily[c("day", "records", "mean_pages")])</code></pre>
-      <p><strong>Check your result.</strong> Monday has four records and a mean of 5.25 pages. Tuesday has four records and a mean of 15 pages.</p>
-      <p><strong>Try it.</strong> Calculate Monday’s mean by hand from the four page counts. What changes if you drop the two zero-page records?</p>
-      <div class="chapter-links"><a href="#r-track">All R chapters</a><a href="#py-4">This chapter in Python</a><a href="#r-5">Next chapter →</a></div>
-    </article>
-
-    <article class="chapter coding-lesson" id="r-5" aria-labelledby="r-5-title">
-      <div class="meta">R · Chapter 5</div>
-      <h2 id="r-5-title">Draw and read a bar chart</h2>
-      <p>A bar chart compares categories. Here each bar stands for a day and its height shows mean pages per record. Start the vertical axis at zero so the bar heights show the comparison fairly. These two days describe the reading log. You would need more data to tell whether Tuesday is usually higher.</p>
-      <pre class="code-sample" tabindex="0" aria-label="R code for chapter 5"><code>bars &lt;- barplot(
-  daily$mean_pages, names.arg = daily$day,
-  ylim = c(0, 18), col = "#17628b",
-  main = "Average pages by day",
-  ylab = "Mean pages per record", xlab = "Day"
-)
-text(bars, daily$mean_pages, labels = daily$mean_pages, pos = 3)</code></pre>
-      <p><strong>Check your result.</strong> The Tuesday bar reaches 15 pages and the Monday bar reaches 5.25. The gap is 9.75 pages per record.</p>
-      <p><strong>Try it.</strong> Make a second chart that shows the mean minutes by day. Do the two charts tell the same story about which day was higher?</p>
-      <div class="chapter-links"><a href="#r-track">All R chapters</a><a href="#py-5">This chapter in Python</a><a href="#penguins-project">Next project →</a></div>
-    </article>
-
-    <article class="chapter coding-lesson" id="penguins-project" aria-labelledby="penguins-title">
-      <h2 id="penguins-title">Do penguin species have different flipper lengths?</h2>
-      <p>Start with measurements from 344 penguins observed near Palmer Station, Antarctica. Each row represents one penguin. For this question, we need two columns: the species and the flipper length in millimeters.</p>
-      <p>Data collected by Kristen Gorman and Palmer Station Antarctica LTER. The lesson uses the simplified Palmer Penguins dataset (CC0). <a href="https://allisonhorst.github.io/palmerpenguins/">Dataset documentation and citation</a> · <a href="https://raw.githubusercontent.com/allisonhorst/palmerpenguins/main/inst/extdata/penguins.csv">Open the CSV</a></p>
-
-      <h3>1. Load the data</h3>
-      <p>Use R 4.1 or newer for the built-in pipe <code>|&gt;</code>. Install tidyverse once, then run these blocks in order. Tidyverse gives us readr to import the CSV, dplyr to work with the table, and ggplot2 to draw the chart.</p>
-      <pre class="code-sample" tabindex="0" aria-label="R code to load the penguin data"><code># Run this once if tidyverse is not installed:
-# install.packages("tidyverse")
-library(tidyverse)
-
-csv_url &lt;- paste0(
-  "https://raw.githubusercontent.com/allisonhorst/palmerpenguins/",
-  "main/inst/extdata/penguins.csv"
-)
-penguins &lt;- read_csv(csv_url, show_col_types = FALSE)
-glimpse(penguins)</code></pre>
-
-      <h3>2. Keep the columns and rows you need</h3>
-      <p>Read <code>|&gt;</code> as “then.” Start with the penguin table, then choose two columns with <code>select()</code>, then keep rows with a recorded flipper length using <code>filter()</code>. A missing length is stored as <code>NA</code>.</p>
-      <pre class="code-sample" tabindex="0" aria-label="R code to clean the penguin data"><code>flippers &lt;- penguins |&gt;
-  select(species, flipper_length_mm) |&gt;
-  filter(!is.na(flipper_length_mm))
-
-nrow(penguins)  # 344 rows before filtering
-nrow(flippers)  # 342 rows after filtering</code></pre>
-      <p>Two rows are missing a flipper measurement. We can still use penguins with a missing value in another column, such as sex, because this comparison only needs species and flipper length.</p>
-
-      <h3>3. Compare counts, means, and medians</h3>
-      <p>Use <code>group_by()</code> to make one group per species. Within each group, <code>n()</code> counts penguins, <code>mean()</code> finds the average, and <code>median()</code> finds the middle of the sorted lengths.</p>
-      <pre class="code-sample" tabindex="0" aria-label="R code to summarize flipper lengths by species"><code>by_species &lt;- flippers |&gt;
-  group_by(species) |&gt;
-  summarise(
-    n_penguins = n(),
-    mean_mm = mean(flipper_length_mm),
-    median_mm = median(flipper_length_mm),
-    .groups = "drop"
-  ) |&gt;
-  arrange(desc(mean_mm))
-
-by_species</code></pre>
-      <div class="first-analysis">
-        <table>
-          <caption>Flipper length by species, means rounded to one decimal</caption>
-          <thead><tr><th scope="col">Species</th><th scope="col">Count</th><th scope="col">Mean (mm)</th><th scope="col">Median (mm)</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">Gentoo</th><td>123</td><td>217.2</td><td>216</td></tr>
-            <tr><th scope="row">Chinstrap</th><td>68</td><td>195.8</td><td>196</td></tr>
-            <tr><th scope="row">Adelie</th><td>151</td><td>190.0</td><td>190</td></tr>
-          </tbody>
-        </table>
-      </div>
-
-      <h3>4. Draw the chart with ggplot2</h3>
-      <p>Give <code>ggplot()</code> the summary table. Map species to the horizontal axis and mean length to the vertical axis. <code>geom_col()</code> draws one bar at each computed mean. In ggplot2, <code>+</code> adds a chart layer.</p>
-      <pre class="code-sample" tabindex="0" aria-label="ggplot2 code for a flipper length bar chart"><code>by_species |&gt;
-  ggplot(aes(x = reorder(species, -mean_mm), y = mean_mm)) +
-  geom_col(fill = "#17628b", width = 0.65) +
-  labs(
-    title = "Average flipper length by penguin species",
-    x = "Species",
-    y = "Mean flipper length (mm)"
-  ) +
-  theme_minimal()</code></pre>
-      <p><strong>What the chart tells us.</strong> In this sample, Gentoo penguins had the longest flippers on average. A bar shows the group average, so use a boxplot of individual measurements to see how much lengths vary and overlap.</p>
-
-      <h3>Try it yourself</h3>
-      <p>Change the chart to show <code>median_mm</code>. Update the species order, title, and vertical-axis label. Does the ranking change?</p>
-      <details>
-        <summary>Check your answer</summary>
-        <p>The ranking stays the same. Gentoo has the highest median (216 mm), followed by Chinstrap (196 mm) and Adelie (190 mm).</p>
-      </details>
-
-      <h3>More real datasets to practice with</h3>
-      <ul>
-        <li><a href="https://jennybc.github.io/gapminder/">Gapminder country data</a>. Pick one country and plot its life expectancy over time.</li>
-        <li><a href="https://nycflights13.tidyverse.org/">New York City flights in 2013</a>. Compare median departure delays by airport using flights with a recorded delay.</li>
-      </ul>
-      <div class="chapter-links"><a href="#r-track">Back to the R lessons</a><a href="#r-adv">Continue to tidyverse and mediation →</a></div>
-    </article>
-
-    <section class="chapter coding-track" id="r-adv" aria-labelledby="r-adv-title">
-      <div class="meta">Advanced · Tidyverse & easy stats</div>
-      <h2 id="r-adv-title">Tidyverse & Simple Mediation</h2>
-      <p>These short lessons use the tidyverse (dplyr + ggplot2) for cleaner code and show how to run a very simple mediation analysis. Install the packages once with <code>install.packages(c("tidyverse", "broom"))</code>. The example is a tiny fictional study of practice, confidence, and quiz score.</p>
-      <ol class="coding-toc">
-        <li><a href="#r-adv-1">Tidy a small dataset</a></li>
-        <li><a href="#r-adv-2">Summarize and plot with dplyr & ggplot2</a></li>
-        <li><a href="#r-adv-3">Simple mediation (practice → confidence → score)</a></li>
-      </ol>
-    </section>
-
-    <article class="chapter coding-lesson" id="r-adv-1" aria-labelledby="r-adv-1-title">
-      <div class="meta">R · Advanced 1</div>
-      <h2 id="r-adv-1-title">Tidy a small dataset</h2>
-      <p>Imagine six students. Each practiced for a different number of minutes, reported how confident they felt (1–10), and then took a short quiz (0–20). We will keep the data in a tidy data frame so later steps stay simple.</p>
-      <pre class="code-sample" tabindex="0" aria-label="R code for advanced chapter 1"><code>library(tidyverse)
-
-students <- tibble(
-  student = c("A","B","C","D","E","F"),
-  practice_min = c(10, 20, 15, 30, 25, 40),
-  confidence = c(4, 6, 5, 8, 7, 9),
-  quiz_score = c(8, 12, 10, 16, 14, 18)
-)
-
-print(students)</code></pre>
-      <p><strong>Check your result.</strong> You should see a 6-row table. Student F practiced the longest (40 min) and scored the highest (18).</p>
-      <p><strong>Try it.</strong> Add a new column called <code>practice_hours</code> that divides minutes by 60. Which student practiced more than half an hour?</p>
-      <div class="chapter-links"><a href="#r-adv">All advanced chapters</a><a href="#r-adv-2">Next chapter →</a></div>
-    </article>
-
-    <article class="chapter coding-lesson" id="r-adv-2" aria-labelledby="r-adv-2-title">
-      <div class="meta">R · Advanced 2</div>
-      <h2 id="r-adv-2-title">Summarize and plot with dplyr & ggplot2</h2>
-      <p>Tidyverse verbs make summaries and plots easier to read. Here we calculate the mean quiz score and draw a simple scatterplot of practice time versus quiz score.</p>
-      <pre class="code-sample" tabindex="0" aria-label="R code for advanced chapter 2"><code># Mean quiz score
-students |&gt;
-  summarise(mean_score = mean(quiz_score))
-
-# Scatterplot
-ggplot(students, aes(x = practice_min, y = quiz_score)) +
-  geom_point(size = 3, color = "#17628b") +
-  geom_smooth(method = "lm", se = FALSE, color = "#b05020") +
-  labs(title = "Practice minutes and quiz score",
-       x = "Practice (minutes)", y = "Quiz score") +
-  theme_minimal()</code></pre>
-      <p><strong>Check your result.</strong> The mean quiz score is 13. The points rise from left to right — more practice tends to go with higher scores in this tiny sample.</p>
-      <p><strong>Try it.</strong> Change the plot so the x-axis is confidence instead of practice minutes. Does the upward pattern still appear?</p>
-      <div class="chapter-links"><a href="#r-adv">All advanced chapters</a><a href="#r-adv-1">← Previous</a><a href="#r-adv-3">Next chapter →</a></div>
-    </article>
-
-    <article class="chapter coding-lesson" id="r-adv-3" aria-labelledby="r-adv-3-title">
-      <div class="meta">R · Advanced 3</div>
-      <h2 id="r-adv-3-title">Simple mediation (practice → confidence → score)</h2>
-      <p>Mediation asks: does practice improve the quiz score partly because it raises confidence? We run three ordinary linear models and look at the numbers in plain language.</p>
-      <pre class="code-sample" tabindex="0" aria-label="R code for advanced chapter 3"><code>library(broom)
-
-# 1. Total effect: practice → score
-total <- lm(quiz_score ~ practice_min, data = students)
-tidy(total)
-
-# 2. Practice → confidence (the mediator)
-a_path <- lm(confidence ~ practice_min, data = students)
-tidy(a_path)
-
-# 3. Practice + confidence → score
-full <- lm(quiz_score ~ practice_min + confidence, data = students)
-tidy(full)</code></pre>
-      <p><strong>How to read it (simply).</strong></p>
-      <ul>
-        <li>The coefficient of <code>practice_min</code> in the first model is the total effect.</li>
-        <li>The coefficient of <code>practice_min</code> in the second model shows how much confidence rises with each extra minute of practice (path a).</li>
-        <li>In the third model, the coefficient of <code>confidence</code> is path b. The coefficient of <code>practice_min</code> that remains is the direct effect. The indirect (mediated) effect is roughly a × b.</li>
-      </ul>
-      <p>In this tiny example the numbers will be large because the sample is only six students — the goal is to see the pattern, not to draw real conclusions.</p>
-      <p><strong>Check your result.</strong> You should see positive coefficients for practice in all models and a positive coefficient for confidence in the full model. The practice coefficient gets smaller once confidence is added — that is the classic mediation pattern.</p>
-      <p><strong>Try it.</strong> Print the three models with <code>summary()</code> instead of <code>tidy()</code>. Which number is the easiest to explain to a friend?</p>
-      <div class="chapter-links"><a href="#r-adv">All advanced chapters</a><a href="#r-adv-2">← Previous</a><a href="#r-track">Back to beginner R track</a></div>
-    </article>
-
-reference →</a></div>
-    </article>
-
-    <section class="chapter coding-track" id="py-track" aria-labelledby="py-title">
-      <div class="meta">Data science project · School reading log</div>
-      <h2 id="py-title">Data Science with Python</h2>
-      <p>Use Python or a Jupyter notebook. Install pandas and Matplotlib with <code>python -m pip install pandas matplotlib</code> in a terminal. Run these five code chunks in order in the same session. The first chunk includes the full practice dataset.</p>
-      <ol class="coding-toc">
-        <li><a href="#py-1">Read and clean the data</a></li>
-        <li><a href="#py-2">Make a new column</a></li>
-        <li><a href="#py-3">Filter and sort rows</a></li>
-        <li><a href="#py-4">Summarize by day</a></li>
-        <li><a href="#py-5">Draw and read a bar chart</a></li>
-      </ol>
-    </section>
-
-    <article class="chapter coding-lesson" id="py-1" aria-labelledby="py-1-title">
-      <div class="meta">Python · Chapter 1</div>
-      <h2 id="py-1-title">Read and clean the data</h2>
-      <p>A CSV is a table written as text. Each row in this fictional reading log is one student’s record for one day. Trim extra spaces so “ Mon ” and “Mon” match. Remove the exact duplicate, then leave out rows that lack a measurement or have a negative count. A real zero is useful data, so keep it.</p>
-      <pre class="code-sample" tabindex="0" aria-label="Python code for chapter 1"><code>from io import StringIO
-import pandas as pd
-
-csv_text = """student,day,minutes,pages
-A, Mon ,20,12
-A,Tue,30,18
-B,Mon,15,9
-B,Tue,25,10
-B,Tue,25,10
-C,Mon,10,0
-C,Tue,40,24
-D,Mon,0,0
-D,Tue,20,8
-E,Mon,,7
-F,Tue,12,-2"""
-raw = pd.read_csv(StringIO(csv_text))
-
-clean = raw.assign(day=raw["day"].str.strip())
-clean = clean.drop_duplicates().dropna()
-clean = clean.loc[
-    (clean["minutes"] &gt;= 0) &amp; (clean["pages"] &gt;= 0)
-].copy()
-clean = clean.astype({"minutes": "int64", "pages": "int64"})
-
-print(len(raw), "raw rows;", len(clean), "clean rows")
-print(clean)</code></pre>
-      <p><strong>Check your result.</strong> You should see 11 raw rows and 8 clean rows. Student D’s Monday record stays because both recorded values are zero.</p>
-      <p><strong>Try it.</strong> Find the three rows that the cleaning rules remove. How is a blank different from zero?</p>
-      <div class="chapter-links"><a href="#py-track">All Python chapters</a><a href="#r-1">This chapter in R</a><a href="#py-2">Next chapter →</a></div>
-    </article>
-
-    <article class="chapter coding-lesson" id="py-2" aria-labelledby="py-2-title">
-      <div class="meta">Python · Chapter 2</div>
-      <h2 id="py-2-title">Make a new column</h2>
-      <p>A rate helps compare sessions of different lengths. Divide pages by minutes to find pages per minute. Calculate the rate only when reading time is greater than zero. A zero-minute record has no defined reading rate, while reading zero pages in ten minutes gives a rate of zero.</p>
-      <pre class="code-sample" tabindex="0" aria-label="Python code for chapter 2"><code>has_time = clean["minutes"] &gt; 0
-clean["pages_per_minute"] = clean["pages"].div(
-    clean["minutes"].where(has_time)
-)
-
-print(clean[["student", "day", "pages_per_minute"]])</code></pre>
-      <p><strong>Check your result.</strong> A’s Monday rate is 12 ÷ 20 = 0.60 pages per minute. D’s Monday rate is missing, shown as NA in R and NaN in pandas.</p>
-      <p><strong>Try it.</strong> Find C’s rate on Monday. Compare it with D’s rate on that day.</p>
-      <div class="chapter-links"><a href="#py-track">All Python chapters</a><a href="#r-2">This chapter in R</a><a href="#py-3">Next chapter →</a></div>
-    </article>
-
-    <article class="chapter coding-lesson" id="py-3" aria-labelledby="py-3-title">
-      <div class="meta">Python · Chapter 3</div>
-      <h2 id="py-3-title">Filter and sort rows</h2>
-      <p>Ask a smaller question. Which records show at least 20 minutes of reading? A filter keeps rows that match a rule. Sort the result so the longest sessions appear first. Keep this result in a new table so you can still use the full clean dataset later.</p>
-      <pre class="code-sample" tabindex="0" aria-label="Python code for chapter 3"><code>long_sessions = clean.loc[clean["minutes"] &gt;= 20].sort_values(
-    ["minutes", "student", "day"], ascending=[False, True, True]
-)
-
-print(long_sessions[["student", "day", "minutes", "pages"]])</code></pre>
-      <p><strong>Check your result.</strong> Five rows pass the filter. C’s 40-minute Tuesday session comes first.</p>
-      <p><strong>Try it.</strong> Change the rule from at least 20 minutes to more than 20 minutes. How many rows remain?</p>
-      <div class="chapter-links"><a href="#py-track">All Python chapters</a><a href="#r-3">This chapter in R</a><a href="#py-4">Next chapter →</a></div>
-    </article>
-
-    <article class="chapter coding-lesson" id="py-4" aria-labelledby="py-4-title">
-      <div class="meta">Python · Chapter 4</div>
-      <h2 id="py-4-title">Summarize by day</h2>
-      <p>A group summary turns many rows into one row per group. Split the full clean table by day, count the records, and calculate the mean pages for each day. The mean is total pages divided by the number of records in that group, including the valid zero-page records.</p>
-      <pre class="code-sample" tabindex="0" aria-label="Python code for chapter 4"><code>daily = clean.groupby("day", as_index=False).agg(
-    records=("pages", "size"),
-    mean_pages=("pages", "mean"),
-)
-
-print(daily)</code></pre>
-      <p><strong>Check your result.</strong> Monday has four records and a mean of 5.25 pages. Tuesday has four records and a mean of 15 pages.</p>
-      <p><strong>Try it.</strong> Calculate Monday’s mean by hand from the four page counts. What changes if you drop the two zero-page records?</p>
-      <div class="chapter-links"><a href="#py-track">All Python chapters</a><a href="#r-4">This chapter in R</a><a href="#py-5">Next chapter →</a></div>
-    </article>
-
-    <article class="chapter coding-lesson" id="py-5" aria-labelledby="py-5-title">
-      <div class="meta">Python · Chapter 5</div>
-      <h2 id="py-5-title">Draw and read a bar chart</h2>
-      <p>A bar chart compares categories. Here each bar stands for a day and its height shows mean pages per record. Start the vertical axis at zero so the bar heights show the comparison fairly. These two days describe the reading log. You would need more data to tell whether Tuesday is usually higher.</p>
-      <pre class="code-sample" tabindex="0" aria-label="Python code for chapter 5"><code>import matplotlib.pyplot as plt
-
-fig, ax = plt.subplots(figsize=(6, 4))
-bars = ax.bar(daily["day"], daily["mean_pages"], color="#17628b")
-ax.set(title="Average pages by day", xlabel="Day",
-       ylabel="Mean pages per record", ylim=(0, 18))
-ax.bar_label(bars, padding=3)
-fig.tight_layout()
-plt.show()</code></pre>
-      <p><strong>Check your result.</strong> The Tuesday bar reaches 15 pages and the Monday bar reaches 5.25. The gap is 9.75 pages per record.</p>
-      <p><strong>Try it.</strong> Make a second chart that shows the mean minutes by day. Do the two charts tell the same story about which day was higher?</p>
-      <div class="chapter-links"><a href="#py-track">All Python chapters</a><a href="#r-5">This chapter in R</a><a href="https://pandas.pydata.org/docs/user_guide/index.html">Python reference →</a></div>
-    </article>
   </div>
 </main>
 <footer><div class="footer-grid"><div><h2>Let’s connect.</h2><p>University of Houston · Houston, Texas</p></div><div class="social"><a href="mailto:tjroy@cougarnet.uh.edu">Email</a><a href="https://www.linkedin.com/in/tamaljoytiroy/" target="_blank">LinkedIn</a><a href="https://github.com/tjroy1997" target="_blank">GitHub</a></div></div></footer>
