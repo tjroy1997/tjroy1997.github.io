@@ -1,177 +1,271 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="Learn data analysis with Tamal Joyti Roy. Try a no-code example, learn statistics in plain language, and practice with R or Python.">
-  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Learn data analysis with Tamal Joyti Roy. Clear free pathways in R, statistics, and Python.">
   <title>Tamal Joyti Roy | Learn Data Analysis</title>
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
   <style>
-    :root{--ink:#18201d;--muted:#62706a;--paper:#f6f7f2;--card:#fff;--accent:#a21d36;--green:#164c3d;--line:#dfe4de;--nav-bg:rgba(246,247,242,.9)}
-    [data-theme="dark"]{--ink:#e8ece9;--muted:#a0aea8;--paper:#0f1613;--card:#1a2320;--accent:#e85d75;--green:#3d8c72;--line:#2a3530;--nav-bg:rgba(15,22,19,.92)}
-    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 "DM Sans",sans-serif;transition:background .3s,color .3s}
-    a{color:inherit}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
-    nav{position:sticky;top:0;z-index:20;background:var(--nav-bg);backdrop-filter:blur(15px);border-bottom:1px solid var(--line)}
-    nav .wrap{height:72px;display:flex;align-items:center;justify-content:space-between}
-    .brand{font:600 22px Newsreader,serif;text-decoration:none}
-    .nav-right{display:flex;align-items:center;gap:12px}
-    .navlinks{display:flex;gap:18px;flex-wrap:wrap}
-    .navlinks a{text-decoration:none;color:var(--muted);font-size:13px;font-weight:600;padding:6px 10px;border-radius:8px;transition:all .2s}
-    .navlinks a:hover{color:var(--accent);background:rgba(162,29,54,.08)}
-    .nav-group-label{display:none;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);padding:16px 14px 4px}
-    .menu-toggle,.theme-toggle{background:none;border:1px solid var(--line);border-radius:999px;width:40px;height:40px;display:grid;place-items:center;cursor:pointer;color:var(--ink);font-size:18px}
-    .menu-toggle{display:none}
-    @media(max-width:1050px){
-      .menu-toggle{display:grid}
-      .navlinks{display:none;position:absolute;top:72px;left:0;right:0;background:var(--card);border-bottom:1px solid var(--line);flex-direction:column;padding:12px 16px 24px;gap:4px;z-index:19;max-height:calc(100dvh - 72px);overflow-y:auto}
-      .navlinks.open{display:flex}
-      .nav-group-label{display:block}
-      .navlinks a{display:block;padding:12px 14px;font-size:16px;border-left:3px solid transparent;border-radius:10px}
-      .navlinks a:hover{background:var(--paper);border-left-color:var(--accent)}
+    :root {
+      --ink: #1a1f1c;
+      --muted: #5c6b64;
+      --paper: #fafaf8;
+      --accent: #1a5f4a;
+      --line: #e8ebe7;
+      --nav-bg: rgba(250,250,248,.92);
     }
-    .hero{padding:80px 0 60px}.hero h1{font:600 clamp(40px,6vw,68px)/1 Newsreader,serif;margin:12px 0 20px}
-    .lead{font-size:18px;color:var(--muted);max-width:640px}
-    .btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--ink);border-radius:999px;padding:10px 16px;text-decoration:none;font-size:14px;font-weight:700}
-    .btn.primary{background:var(--green);border-color:var(--green);color:#fff}
-    section{padding:60px 0;border-top:1px solid var(--line);scroll-margin-top:80px}
-    .section-head h2{font:600 36px Newsreader,serif;margin:0 0 12px}
-    .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:12px}
-  
-    .hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0}
-    .hero .about{max-width:65ch;color:var(--muted);margin-bottom:0}
-    .learning-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}
-    .learning-grid .card{display:flex;flex-direction:column;margin:0}
-    .learning-grid h3{margin:0;font:600 24px Newsreader,serif}
-    .learning-grid p{color:var(--muted);margin:8px 0 16px}
-    .learning-grid a{font-weight:700;color:var(--accent);margin-top:auto;text-underline-offset:3px}
-    .learning-tools{display:flex;flex-wrap:wrap;gap:8px 20px;margin:22px 0 0;padding:0;list-style:none}
-    .learning-tools a{text-underline-offset:3px}
-    :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-    [data-theme="dark"] .btn.primary{color:#0f1613;background:#85c7b2;border-color:#85c7b2}
-    @media(max-width:1150px){.navlinks{gap:4px}.navlinks a{padding-inline:6px}}
-    @media(max-width:1050px){.hero{padding:52px 0 40px}}
-    @media(max-width:620px){.learning-grid{grid-template-columns:1fr}}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-    .visitor-strip{background:#103a30;color:#d5e1dc;text-align:center;padding:14px 20px;border-top:1px solid rgba(255,255,255,.1);font-size:13px}
-    .visitor-strip img{display:inline-block;vertical-align:middle;height:22px;margin-left:8px}
-    
+    [data-theme="dark"] {
+      --ink: #eef2ef;
+      --muted: #a8b5af;
+      --paper: #111614;
+      --accent: #5cb896;
+      --line: #2a332e;
+      --nav-bg: rgba(17,22,20,.94);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font: 17px/1.7 "DM Sans", system-ui, sans-serif;
+      transition: background .25s, color .25s;
+    }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    a:hover { text-decoration-thickness: 2px; }
+    .wrap { width: min(720px, calc(100% - 48px)); margin: auto; }
+    nav {
+      position: sticky; top: 0; z-index: 10;
+      background: var(--nav-bg);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    nav .inner {
+      height: 64px;
+      display: flex; align-items: center; justify-content: space-between;
+      width: min(1100px, calc(100% - 40px)); margin: auto;
+    }
+    .brand {
+      font: 600 20px Newsreader, serif;
+      text-decoration: none;
+      color: var(--ink);
+    }
+    .navlinks { display: flex; gap: 28px; }
+    .navlinks a {
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 15px;
+      font-weight: 500;
+    }
+    .navlinks a:hover { color: var(--accent); }
+    .controls { display: flex; gap: 8px; align-items: center; }
+    button.icon {
+      background: none;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      width: 40px; height: 40px;
+      display: grid; place-items: center;
+      cursor: pointer;
+      color: var(--ink);
+      font-size: 16px;
+    }
+    .menu-toggle { display: none; }
+    @media (max-width: 700px) {
+      .menu-toggle { display: grid; }
+      .navlinks {
+        display: none;
+        position: absolute;
+        top: 64px; left: 0; right: 0;
+        background: var(--paper);
+        border-bottom: 1px solid var(--line);
+        flex-direction: column;
+        padding: 16px 24px 28px;
+        gap: 4px;
+      }
+      .navlinks.open { display: flex; }
+      .navlinks a { padding: 14px 0; font-size: 17px; }
+    }
+    header.hero {
+      padding: 96px 0 48px;
+    }
+    header.hero h1 {
+      font: 600 clamp(36px, 7vw, 56px)/1.1 Newsreader, serif;
+      margin: 0 0 20px;
+      letter-spacing: -0.02em;
+    }
+    header.hero p.lead {
+      font-size: 19px;
+      color: var(--muted);
+      margin: 0 0 32px;
+      max-width: 56ch;
+    }
+    .actions { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 12px 20px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 15px;
+      border: 1px solid var(--ink);
+    }
+    .btn.primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    [data-theme="dark"] .btn.primary { color: #111614; }
+    section { padding: 64px 0; border-top: 1px solid var(--line); }
+    section h2 {
+      font: 600 32px Newsreader, serif;
+      margin: 0 0 24px;
+    }
+    .paths { display: grid; gap: 20px; }
+    .path {
+      padding: 20px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .path:last-child { border-bottom: none; }
+    .path h3 {
+      font: 600 22px Newsreader, serif;
+      margin: 0 0 6px;
+    }
+    .path p { margin: 0 0 10px; color: var(--muted); }
+    .path a { font-weight: 600; }
+    .list { margin: 0; padding: 0; list-style: none; }
+    .list li {
+      padding: 12px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .list li:last-child { border-bottom: none; }
+    .list strong { display: block; margin-bottom: 2px; }
+    .muted { color: var(--muted); }
+    footer {
+      padding: 48px 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 14px;
+      border-top: 1px solid var(--line);
+    }
+    :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      body { transition: none; }
+    }
   </style>
 </head>
 <body>
-<nav><div class="wrap"><a class="brand" href="#top">Tamal Joyti Roy</a><div class="nav-right"><div class="navlinks" id="navlinks">
-  <div class="nav-group-label">Learn</div>
-  <a href="notes.html">Learn Data Analysis</a>
-  <a href="tools.html">Tools</a>
-  <a href="snippets.html">Snippets</a>
-  <a href="playground.html">Playground</a>
-  <div class="nav-group-label">Academic</div>
-  <a href="#work">Experience</a>
-  <a href="#publications">Publications</a>
-  <a href="#research">Research</a>
-  <a href="#awards">Awards</a>
-  <a href="#posters">Posters</a>
-  <a href="#impact">Impact</a>
-  <div class="nav-group-label">Personal</div>
-  <a href="#gallery">Gallery</a>
-  <a href="social.html">Updates</a>
-  <div class="nav-group-label">About</div>
-  <a href="#education">Education</a>
-  <a href="#contact">Contact</a>
-</div><button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode" aria-pressed="false">☾</button><button class="menu-toggle" id="menuToggle" type="button" aria-label="Menu" aria-controls="navlinks" aria-expanded="false">☰</button></div></div></nav>
-<script>
-(function(){
-  var menuBtn=document.getElementById('menuToggle'),nav=document.getElementById('navlinks');
-  function setMenu(o){nav.classList.toggle('open',o);menuBtn.setAttribute('aria-expanded',String(o));menuBtn.textContent=o?'✕':'☰';}
-  menuBtn.onclick=function(){setMenu(!nav.classList.contains('open'))};
-  nav.querySelectorAll('a').forEach(a=>a.onclick=()=>setMenu(false));
-  var t=document.getElementById('themeToggle');
-  function setTheme(th){document.documentElement.setAttribute('data-theme',th);t.textContent=th==='dark'?'☀':'☾';t.setAttribute('aria-pressed',String(th==='dark'));}
-  var s;try{s=localStorage.getItem('theme')}catch{};
-  setTheme(s|| (matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'));
-  t.onclick=function(){var th=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';setTheme(th);try{localStorage.setItem('theme',th)}catch{}};
-})();
-</script>
-<main id="top">
-  <header class="hero wrap">
-    <h1>Learn data science with trusted, free resources.</h1>
-    <p class="lead">Follow a clear beginner pathway through R, data visualization, statistics, and reproducible analysis. Explore carefully selected free learning materials from original authors and educators.</p>
-    <div class="hero-actions">
-      <a class="btn primary" href="notes.html#r-start">Start learning for free →</a>
-      <a class="btn" href="#learning">Explore learning paths</a>
-      <a class="btn" href="TJR_CV.pdf" target="_blank" rel="noopener">View my CV ↗</a>
+  <nav>
+    <div class="inner">
+      <a class="brand" href="#top">Tamal Joyti Roy</a>
+      <div class="controls">
+        <div class="navlinks" id="navlinks">
+          <a href="notes.html">Learn</a>
+          <a href="tools.html">Tools</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <button class="icon theme-toggle" id="themeToggle" type="button" aria-label="Toggle theme" aria-pressed="false">☽</button>
+        <button class="icon menu-toggle" id="menuToggle" type="button" aria-label="Menu" aria-controls="navlinks" aria-expanded="false">☰</button>
+      </div>
     </div>
-    <p class="about">I’m Tamal Joyti Roy, a doctoral student in Measurement, Quantitative Methods &amp; Learning Sciences at the University of Houston. My research focuses on student motivation, engagement, and digital health.</p>
-  </header>
-  <section id="learning"><div class="wrap">
-    <div class="section-head"><h2>Choose your learning path</h2></div>
-    <div class="learning-grid">
-      <article class="card">
-        <h3>Statistics in plain language</h3>
-        <p>Learn what an average tells you, how to compare groups, and how to make sense of uncertainty.</p>
-        <a href="notes.html#ch1">Start with averages →</a>
-      </article>
-      <article class="card">
-        <h3>Data analysis with R</h3>
-        <p>Follow a beginner-friendly sequence of free R programming, tidyverse, data cleaning, and visualization resources.</p>
-        <a href="notes.html#r-start">Start learning R →</a>
-      </article>
-      <article class="card">
-        <h3>Data analysis with Python</h3>
-        <p>Discover free Python programming, pandas, and visualization learning materials from original educators.</p>
-        <a href="notes.html#python-learn">Browse Python resources →</a>
-      </article>
-    </div>
-    <ul class="learning-tools" aria-label="Practice tools and references">
-      <li><a href="method-finder.html">Find a statistical method</a></li>
-      <li><a href="playground.html">Explore your own data</a></li>
-      <li><a href="math-symbols.html">Look up a math symbol</a></li>
-      <li><a href="tools.html">Use statistical calculators</a></li>
-      <li><a href="snippets.html">Find a code example</a></li>
-    </ul>
-  </div></section>
-  <section id="work"><div class="wrap"><div class="section-head"><h2>Current work</h2></div>
-    <div class="card"><strong>Research Assistant</strong> · Tilman J. Fertitta Family College of Medicine<br><span style="color:var(--muted)">Preparing quantitative datasets and supporting psychometric analyses.</span></div>
-    <div class="card"><strong>Research Assistant</strong> · BOUNCE Project<br><span style="color:var(--muted)">Data collection, analysis, and mentoring under an NSF AISL grant.</span></div>
-  </div></section>
-  <section id="publications"><div class="wrap"><div class="section-head"><h2>Selected publications</h2></div>
-    <div class="card"><strong>Social isolation, eHealth engagement, and psychological distress among U.S. adults.</strong> <em>Health Education & Behavior.</em> 2026</div>
-    <div class="card"><strong>Grit in undergraduate medical education: A scoping review.</strong> <em>Medical Science Educator.</em> 2026</div>
-    <p><a href="https://scholar.google.com/citations?user=7d_3jGEAAAAJ&hl=en" target="_blank" style="color:var(--green);font-weight:700">All publications on Google Scholar ↗</a></p>
-  </div></section>
-  <section id="research"><div class="wrap"><div class="section-head"><h2>Research</h2></div>
-    <div class="card"><strong>Psychometrics & Measurement</strong><br><span style="color:var(--muted)">Reliability, dimensionality, pilot-measure validation, SEM, multilevel modeling, and serial mediation.</span></div>
-    <div class="card"><strong>Digital Health Engagement</strong><br><span style="color:var(--muted)">HINTS studies of online health information seeking, wearables, eHealth engagement, and digital health equity.</span></div>
-    <div class="card"><strong>Learning Sciences</strong><br><span style="color:var(--muted)">Grit, self-efficacy, academic belonging, growth mindset, and science engagement.</span></div>
-  </div></section>
-  <section id="awards"><div class="wrap"><div class="section-head"><h2>Awards & Funding</h2></div>
-    <div class="card"><strong>PHLS Doctoral Student First Author Award</strong> · Fall 2026 · $100</div>
-    <div class="card"><strong>Basheer A. Hashmi Scholarship</strong> · 2026–2027 · $5,000</div>
-    <div class="card"><strong>Joshua Weinstein Memorial Endowed Scholarship</strong> · 2025–2026 · $2,000</div>
-    <div class="card"><strong>Graduate Student Poster Award Finalist</strong> · APA Division 15, 2025</div>
-  </div></section>
-  <section id="posters"><div class="wrap"><div class="section-head"><h2>Poster Presentations</h2></div>
-    <div class="card"><strong>Emotional Eating in Hispanic Adolescents</strong> · APA 2025<br><a href="posters/emotional-eating-hispanic-adolescents.pdf" style="color:var(--green);font-weight:700">Open poster →</a></div>
-    <div class="card"><strong>Self-Efficacy and Academic Procrastination</strong> · APA 2025<br><a href="posters/self-efficacy-regulation-academic-procrastination.pdf" style="color:var(--green);font-weight:700">Open poster →</a></div>
-    <div class="card"><strong>Anxiety, Body Discrepancy, Sleep & BMI</strong> · APA 2025<br><a href="posters/anxiety-body-discrepancy-sleep-bmi.pdf" style="color:var(--green);font-weight:700">Open poster →</a></div>
-  </div></section>
-  <section id="impact"><div class="wrap"><div class="section-head"><h2>Scholarly Impact</h2></div>
-    <div class="card"><strong>9</strong> publications · <strong>100+</strong> citations · <strong>h-index 5</strong><br><a href="https://scholar.google.com/citations?user=7d_3jGEAAAAJ&hl=en" target="_blank" style="color:var(--green);font-weight:700">Google Scholar profile →</a></div>
-  </div></section>
-  <section id="gallery"><div class="wrap"><div class="section-head"><h2>Gallery</h2></div>
-    <div class="card">Conference and personal photography collections.<br><a href="social.html" style="color:var(--green);font-weight:700">View updates & gallery →</a></div>
-  </div></section>
-  <section id="education"><div class="wrap"><div class="section-head"><h2>Education</h2></div>
-    <div class="card"><strong>Ph.D.</strong> · University of Houston · 2023–Present<br>Measurement, Quantitative Methods & Learning Sciences</div>
-    <div class="card"><strong>B.Sc. Engg.</strong> · North Western University, Bangladesh · 2016–2020<br>Computer Science and Engineering</div>
-  </div></section>
-  <section id="contact"><div class="wrap"><div class="section-head"><h2>Contact</h2></div>
-    <p><a href="mailto:tjroy@cougarnet.uh.edu" style="color:var(--green);font-weight:700">tjroy@cougarnet.uh.edu</a></p>
-    <p><a href="https://github.com/tjroy1997" target="_blank">GitHub</a> · <a href="https://scholar.google.com/citations?user=7d_3jGEAAAAJ&hl=en" target="_blank">Google Scholar</a> · <a href="https://orcid.org/0000-0002-5319-2726" target="_blank">ORCID</a></p>
-  </div></section>
-</main>
-<footer style="background:var(--green);color:#fff;padding:40px 0;text-align:center"><div class="wrap">Tamal Joyti Roy · University of Houston</div></footer>
+  </nav>
 
-<div class="visitor-strip"><span>Website visitors</span><img src="https://hits.sh/tjroy1997.github.io.svg?style=flat-square&label=Visitors&color=164c3d&labelColor=103a30" alt="Visitor counter"></div>
+  <script>
+  (function(){
+    const menuBtn = document.getElementById('menuToggle');
+    const nav = document.getElementById('navlinks');
+    const setMenu = (open) => {
+      nav.classList.toggle('open', open);
+      menuBtn.setAttribute('aria-expanded', String(open));
+      menuBtn.textContent = open ? '✕' : '☰';
+    };
+    menuBtn.onclick = () => setMenu(!nav.classList.contains('open'));
+    nav.querySelectorAll('a').forEach(a => a.onclick = () => setMenu(false));
+
+    const themeBtn = document.getElementById('themeToggle');
+    const setTheme = (th) => {
+      document.documentElement.setAttribute('data-theme', th);
+      themeBtn.textContent = th === 'dark' ? '☀' : '☽';
+      themeBtn.setAttribute('aria-pressed', String(th === 'dark'));
+    };
+    let saved;
+    try { saved = localStorage.getItem('theme'); } catch {}
+    setTheme(saved || (matchMedia('(prefers-color-scheme:dark)').matches ? 'dark' : 'light'));
+    themeBtn.onclick = () => {
+      const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      setTheme(next);
+      try { localStorage.setItem('theme', next); } catch {}
+    };
+  })();
+  </script>
+
+  <main id="top">
+    <header class="hero wrap">
+      <h1>Learn data analysis with clear, free paths.</h1>
+      <p class="lead">Beginner-friendly sequences through R, statistics, and Python. No cost, no accounts required — just focused practice with trusted open resources.</p>
+      <div class="actions">
+        <a class="btn primary" href="notes.html#r-start">Start with R →</a>
+        <a class="btn" href="TJR_CV.pdf" target="_blank" rel="noopener">CV</a>
+      </div>
+    </header>
+
+    <section id="paths">
+      <div class="wrap">
+        <h2>Learning paths</h2>
+        <div class="paths">
+          <div class="path">
+            <h3>Statistics in plain language</h3>
+            <p>What averages, comparisons, and uncertainty actually mean.</p>
+            <a href="notes.html#ch1">Start with averages →</a>
+          </div>
+          <div class="path">
+            <h3>Data analysis with R</h3>
+            <p>Import, clean, explore, and visualize real data step by step.</p>
+            <a href="notes.html#r-start">Begin R pathway →</a>
+          </div>
+          <div class="path">
+            <h3>Data analysis with Python</h3>
+            <p>Pandas, visualization, and practical workflows after R foundations.</p>
+            <a href="notes.html#python-learn">Browse Python resources →</a>
+          </div>
+        </div>
+        <p style="margin-top:28px">
+          <a href="method-finder.html">Find a statistical method</a> ·
+          <a href="playground.html">Explore your data</a> ·
+          <a href="tools.html">Calculators</a> ·
+          <a href="snippets.html">Code examples</a>
+        </p>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="wrap">
+        <h2>About</h2>
+        <p>I’m Tamal Joyti Roy, a doctoral student in Measurement, Quantitative Methods & Learning Sciences at the University of Houston. My work centers on student motivation, engagement, and digital health.</p>
+        <ul class="list">
+          <li><strong>Current roles</strong> <span class="muted">Research Assistant, Tilman J. Fertitta Family College of Medicine · BOUNCE Project (NSF AISL)</span></li>
+          <li><strong>Research</strong> <span class="muted">Psychometrics & measurement · Digital health engagement · Learning sciences</span></li>
+          <li><strong>Education</strong> <span class="muted">Ph.D. candidate, University of Houston (2023–) · B.Sc. Computer Science & Engineering, North Western University, Bangladesh (2016–2020)</span></li>
+        </ul>
+        <p style="margin-top:20px"><a href="https://scholar.google.com/citations?user=7d_3jGEAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a> · <a href="https://orcid.org/0000-0002-5319-2726" target="_blank" rel="noopener">ORCID</a> · <a href="https://github.com/tjroy1997" target="_blank" rel="noopener">GitHub</a></p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="wrap">
+        <h2>Contact</h2>
+        <p><a href="mailto:tjroy@cougarnet.uh.edu">tjroy@cougarnet.uh.edu</a></p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">Tamal Joyti Roy · University of Houston</div>
+  </footer>
 </body>
 </html>
