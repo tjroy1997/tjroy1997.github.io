@@ -20,7 +20,7 @@
     .navlinks a:hover{color:var(--accent);background:rgba(162,29,54,.06)}
     .menu-toggle,.theme-toggle{background:none;border:1px solid var(--line);border-radius:999px;width:40px;height:40px;display:grid;place-items:center;cursor:pointer;color:var(--ink);font-size:17px}
     .menu-toggle{display:none}
-    @media(max-width:900px){
+    @media(max-width:1200px){
       .menu-toggle{display:grid}
       .navlinks{display:none;position:absolute;top:64px;left:0;right:0;background:var(--card);border-bottom:1px solid var(--line);flex-direction:column;padding:12px 16px 24px;gap:2px;z-index:19;max-height:calc(100dvh - 64px);overflow-y:auto}
       .navlinks.open{display:flex}
@@ -60,6 +60,7 @@
     <div class="nav-right">
       <div class="navlinks" id="navlinks">
         <a href="notes.html">Learn</a>
+        <a href="statistics-atlas.html">Atlas</a>
         <a href="tools.html">Tools</a>
         <a href="snippets.html">Snippets</a>
         <a href="playground.html">Playground</a>
@@ -97,7 +98,8 @@
     <h1>Learn data science with trusted, free resources.</h1>
     <p class="lead">Follow a clear beginner pathway through R, data visualization, statistics, and reproducible analysis. Explore carefully selected free learning materials from original authors and educators.</p>
     <div class="actions">
-      <a class="btn primary" href="notes.html#r-start">Start learning for free →</a>
+      <a class="btn primary" href="statistics-atlas.html">Explore the Statistics Atlas →</a>
+      <a class="btn" href="notes.html#r-start">Start learning for free →</a>
       <a class="btn" href="#learning">Explore learning paths</a>
       <a class="btn" href="TJR_CV.pdf" target="_blank" rel="noopener">View my CV ↗</a>
     </div>
@@ -124,6 +126,7 @@
       </div>
     </div>
     <ul class="tool-links" aria-label="Practice tools and references">
+      <li><a href="statistics-atlas.html">Explore interactive statistics</a></li>
       <li><a href="method-finder.html">Find a statistical method</a></li>
       <li><a href="playground.html">Explore your own data</a></li>
       <li><a href="math-symbols.html">Look up a math symbol</a></li>
